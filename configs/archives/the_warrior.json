@@ -1,0 +1,22 @@
+{
+  "name": "The Warrior",
+  "description": "A brave soldier who fell defending the Akianda Archive. His courage lives on.",
+  "required_trait": "bravery",
+  "element": "none",
+  "max_level": 5,
+  "exp_curve": [0, 100, 300, 600, 1000],
+  "exp_per_recall": 25,
+  "skills": [
+    {"skill": "power_strike", "unlock_level": 1},
+    {"skill": "war_cry", "unlock_level": 2},
+    {"skill": "cleave", "unlock_level": 3},
+    {"skill": "blade_fury", "unlock_level": 4}
+  ],
+  "communion": {
+    "duration": 3,
+    "buffs": {"might": 2, "grace": 1},
+    "unlock_level": 5
+  },
+  "primary_growth": {"might": 3, "vigor": 2, "hp": 5},
+  "secondary_growth": {"might": 1, "vigor": 1, "hp": 2}
+}

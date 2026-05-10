@@ -1,0 +1,11 @@
+{
+  "name": "Soothe",
+  "type": "buff",
+  "target": "single_ally",
+  "multiplier": 0,
+  "delay": 30,
+  "memoriam_cost": 1,
+  "buff_stats": {"vigor": 1, "ward": 1},
+  "buff_duration": 3,
+  "description": "Channel the Maid's calming presence. T1 Vigor and Ward buff."
+}

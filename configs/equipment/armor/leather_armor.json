@@ -1,0 +1,7 @@
+{
+  "name": "Leather Armor",
+  "slot": "armor",
+  "type": "light_armor",
+  "stat_bonuses": {"vigor": 3, "grace": 2, "hp": 8},
+  "element": "none"
+}

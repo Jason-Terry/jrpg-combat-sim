@@ -1,0 +1,7 @@
+{
+  "name": "Chain Mail",
+  "slot": "armor",
+  "type": "heavy_armor",
+  "stat_bonuses": {"vigor": 6, "hp": 15},
+  "element": "none"
+}

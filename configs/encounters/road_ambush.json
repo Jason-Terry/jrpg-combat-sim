@@ -1,0 +1,5 @@
+{
+  "name": "Road Ambush",
+  "description": "Bandits block the mountain pass.",
+  "enemies": ["brigand", "bandit_leader"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Silver Rapier",
+  "slot": "weapon",
+  "type": "rapier",
+  "stat_bonuses": {"might": 4, "grace": 2, "mind": 2},
+  "element": "none"
+}

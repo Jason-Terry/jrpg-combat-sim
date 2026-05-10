@@ -1,0 +1,23 @@
+{
+  "name": "Bandit Leader",
+  "stats": {
+    "hp": 140, "might": 26, "vigor": 16,
+    "mind": 10, "ward": 12, "grace": 10,
+    "fortune": 8, "presence": 15
+  },
+  "skills": ["sword_slash", "commanding_shout"],
+  "ai": [
+    {
+      "if": "allies_alive",
+      "and": "no_active_buff_on_allies",
+      "do": "Commanding Shout",
+      "target": "random_ally_other"
+    },
+    {
+      "if": "target_hp_below", "value": 0.25,
+      "do": "Sword Slash",
+      "target": "lowest_hp_enemy"
+    },
+    {"do": "Sword Slash", "target": "aggro_weighted"}
+  ]
+}

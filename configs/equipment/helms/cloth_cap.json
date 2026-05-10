@@ -1,0 +1,7 @@
+{
+  "name": "Cloth Cap",
+  "slot": "helm",
+  "type": "light_helm",
+  "stat_bonuses": {"mind": 2, "ward": 1},
+  "element": "none"
+}

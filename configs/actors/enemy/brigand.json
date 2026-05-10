@@ -1,0 +1,13 @@
+{
+  "name": "Brigand",
+  "stats": {
+    "hp": 80, "might": 20, "vigor": 10,
+    "mind": 8, "ward": 8, "grace": 12,
+    "fortune": 5, "presence": 10
+  },
+  "skills": ["hack", "wild_swing"],
+  "ai": [
+    {"do": "Wild Swing", "chance": 0.3, "target": "aggro_weighted"},
+    {"do": "Hack", "target": "aggro_weighted"}
+  ]
+}

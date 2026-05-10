@@ -1,0 +1,7 @@
+{
+  "name": "Iron Sword & Shield",
+  "slot": "weapon",
+  "type": "sword_shield",
+  "stat_bonuses": {"might": 3, "vigor": 5, "presence": 3},
+  "element": "none"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Warm Meal",
+  "type": "heal",
+  "target": "all_allies",
+  "multiplier": 1.5,
+  "delay": 50,
+  "memoriam_cost": 2,
+  "description": "Channel the Maid's hospitality. Heals the entire party."
+}

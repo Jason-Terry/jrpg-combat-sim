@@ -1,0 +1,7 @@
+{
+  "name": "Iron Rapier",
+  "slot": "weapon",
+  "type": "rapier",
+  "stat_bonuses": {"might": 3, "grace": 3, "fortune": 2},
+  "element": "none"
+}

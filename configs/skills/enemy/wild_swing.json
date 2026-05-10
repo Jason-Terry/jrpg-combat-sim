@@ -1,0 +1,8 @@
+{
+  "name": "Wild Swing",
+  "type": "physical",
+  "target": "single_enemy",
+  "multiplier": 1.5,
+  "delay": 65,
+  "description": "Reckless wide attack. High delay."
+}

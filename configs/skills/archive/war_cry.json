@@ -1,0 +1,11 @@
+{
+  "name": "War Cry",
+  "type": "buff",
+  "target": "self",
+  "multiplier": 0,
+  "delay": 30,
+  "memoriam_cost": 1,
+  "buff_stats": {"might": 1},
+  "buff_duration": 3,
+  "description": "Channel the Warrior's battle fury. T1 Might buff on self."
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Fedele",
+  "traits": ["strength", "protective", "integrity"],
+  "allowed_equipment": {
+    "weapon": ["rapier"],
+    "armor": ["light_armor"],
+    "helm": ["light_helm"],
+    "accessory": ["accessory"]
+  },
+  "equipment": {
+    "weapon": "iron_rapier",
+    "armor": "leather_armor",
+    "helm": "cloth_cap",
+    "acc1": null,
+    "acc2": null,
+    "acc3": null
+  },
+  "stats": {
+    "hp": 95, "might": 22, "vigor": 12,
+    "mind": 18, "ward": 14, "grace": 20,
+    "fortune": 12, "presence": 10
+  },
+  "growth": {
+    "hp": "C", "might": "B", "vigor": "D",
+    "mind": "A", "ward": "B", "grace": "A",
+    "fortune": "B", "presence": "D"
+  },
+  "skills": ["quick_thrust", "piercing_lunge", "encouraging_word"],
+  "archives": {
+    "primary": null,
+    "secondary": []
+  }
+}

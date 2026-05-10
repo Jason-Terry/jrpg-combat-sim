@@ -1,0 +1,9 @@
+{
+  "name": "Cleave",
+  "type": "recall",
+  "target": "all_enemies",
+  "multiplier": 2.0,
+  "delay": 55,
+  "memoriam_cost": 3,
+  "description": "Channel the Warrior's sweeping strike. Hits all enemies."
+}

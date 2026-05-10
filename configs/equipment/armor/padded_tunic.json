@@ -1,0 +1,7 @@
+{
+  "name": "Padded Tunic",
+  "slot": "armor",
+  "type": "light_armor",
+  "stat_bonuses": {"vigor": 2, "grace": 3, "ward": 2, "hp": 5},
+  "element": "none"
+}

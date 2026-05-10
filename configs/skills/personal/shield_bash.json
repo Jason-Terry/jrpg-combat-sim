@@ -1,0 +1,9 @@
+{
+  "name": "Shield Bash",
+  "type": "physical",
+  "target": "single_enemy",
+  "multiplier": 1.2,
+  "delay": 45,
+  "delay_push": 25,
+  "description": "Bash with shield. Modest damage, pushes target back in turn order."
+}

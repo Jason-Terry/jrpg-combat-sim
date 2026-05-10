@@ -1,0 +1,8 @@
+{
+  "name": "Sword Slash",
+  "type": "physical",
+  "target": "single_enemy",
+  "multiplier": 1.2,
+  "delay": 40,
+  "description": "Practiced blade work."
+}

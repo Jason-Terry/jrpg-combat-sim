@@ -1,0 +1,10 @@
+{
+  "name": "Encouraging Word",
+  "type": "buff",
+  "target": "single_ally",
+  "multiplier": 0,
+  "delay": 35,
+  "buff_stats": {"might": 1, "vigor": 1},
+  "buff_duration": 2,
+  "description": "Rally an ally. Boosts Might and Vigor for 2 turns."
+}

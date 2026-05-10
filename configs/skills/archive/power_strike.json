@@ -1,0 +1,9 @@
+{
+  "name": "Power Strike",
+  "type": "recall",
+  "target": "single_enemy",
+  "multiplier": 3.0,
+  "delay": 45,
+  "memoriam_cost": 2,
+  "description": "Channel the Warrior's killing blow. Heavy single-target damage."
+}

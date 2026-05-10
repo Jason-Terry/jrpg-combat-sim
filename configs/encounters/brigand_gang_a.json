@@ -1,0 +1,5 @@
+{
+  "name": "Brigand Gang A",
+  "description": "A pack of highway thugs looking for easy coin.",
+  "enemies": ["brigand", "brigand", "brigand"]
+}

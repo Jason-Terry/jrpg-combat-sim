@@ -1,0 +1,21 @@
+{
+  "name": "The Maid",
+  "description": "A compassionate servant who tended to the sick and weary. Her kindness endures.",
+  "required_trait": "compassion",
+  "element": "none",
+  "max_level": 5,
+  "exp_curve": [0, 60, 150, 300, 500],
+  "exp_per_recall": 20,
+  "skills": [
+    {"skill": "mending_touch", "unlock_level": 1},
+    {"skill": "soothe", "unlock_level": 2},
+    {"skill": "warm_meal", "unlock_level": 3}
+  ],
+  "communion": {
+    "duration": 3,
+    "buffs": {"mind": 1, "ward": 1},
+    "unlock_level": 5
+  },
+  "primary_growth": {"mind": 3, "ward": 2, "hp": 3},
+  "secondary_growth": {"mind": 1, "ward": 1, "hp": 1}
+}

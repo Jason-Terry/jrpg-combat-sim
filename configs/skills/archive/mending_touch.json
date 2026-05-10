@@ -1,0 +1,9 @@
+{
+  "name": "Mending Touch",
+  "type": "heal",
+  "target": "single_ally",
+  "multiplier": 2.0,
+  "delay": 35,
+  "memoriam_cost": 1,
+  "description": "Channel the Maid's gentle care. Moderate heal."
+}

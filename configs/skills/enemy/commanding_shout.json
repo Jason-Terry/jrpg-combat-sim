@@ -1,0 +1,12 @@
+{
+  "name": "Commanding Shout",
+  "type": "buff",
+  "target": "single_ally_other",
+  "multiplier": 0,
+  "delay": 30,
+  "buff_stats": {"might": 1},
+  "buff_tier": 2,
+  "buff_duration": 3,
+  "delay_push": -25,
+  "description": "Rallies an ally. T2 Might buff and hastens them."
+}

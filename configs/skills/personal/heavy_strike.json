@@ -1,0 +1,8 @@
+{
+  "name": "Heavy Strike",
+  "type": "physical",
+  "target": "single_enemy",
+  "multiplier": 1.8,
+  "delay": 55,
+  "description": "A powerful overhead blow. High delay."
+}

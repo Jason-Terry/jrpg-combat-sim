@@ -1,0 +1,33 @@
+{
+  "name": "Armin",
+  "traits": ["bravery", "curiosity", "compassion"],
+  "allowed_equipment": {
+    "weapon": ["sword_shield"],
+    "armor": ["heavy_armor"],
+    "helm": ["heavy_helm"],
+    "accessory": ["accessory"]
+  },
+  "equipment": {
+    "weapon": "steel_sword_shield",
+    "armor": "chain_mail",
+    "helm": "iron_helm",
+    "acc1": null,
+    "acc2": null,
+    "acc3": null
+  },
+  "stats": {
+    "hp": 120, "might": 28, "vigor": 18,
+    "mind": 12, "ward": 10, "grace": 14,
+    "fortune": 8, "presence": 20
+  },
+  "growth": {
+    "hp": "A", "might": "A", "vigor": "B",
+    "mind": "D", "ward": "C", "grace": "C",
+    "fortune": "C", "presence": "B"
+  },
+  "skills": ["slash", "heavy_strike", "shield_bash", "first_aid"],
+  "archives": {
+    "primary": "the_warrior",
+    "secondary": ["the_maid"]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Iron Helm",
+  "slot": "helm",
+  "type": "heavy_helm",
+  "stat_bonuses": {"vigor": 2, "ward": 2},
+  "element": "none"
+}

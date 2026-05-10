@@ -1,0 +1,9 @@
+{
+  "name": "Blade Fury",
+  "type": "recall",
+  "target": "single_enemy",
+  "multiplier": 5.0,
+  "delay": 60,
+  "memoriam_cost": 3,
+  "description": "Channel the Warrior's ultimate technique. Devastating single-target."
+}

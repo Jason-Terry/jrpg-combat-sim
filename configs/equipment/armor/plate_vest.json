@@ -1,0 +1,7 @@
+{
+  "name": "Plate Vest",
+  "slot": "armor",
+  "type": "heavy_armor",
+  "stat_bonuses": {"vigor": 8, "hp": 10},
+  "element": "none"
+}

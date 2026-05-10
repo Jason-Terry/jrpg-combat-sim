@@ -1,0 +1,8 @@
+{
+  "name": "Slash",
+  "type": "physical",
+  "target": "single_enemy",
+  "multiplier": 1.0,
+  "delay": 30,
+  "description": "A quick sword strike."
+}

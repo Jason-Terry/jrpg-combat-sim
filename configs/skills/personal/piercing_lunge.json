@@ -1,0 +1,8 @@
+{
+  "name": "Piercing Lunge",
+  "type": "physical",
+  "target": "single_enemy",
+  "multiplier": 1.6,
+  "delay": 50,
+  "description": "Commit to a deep thrust. High damage, high delay."
+}

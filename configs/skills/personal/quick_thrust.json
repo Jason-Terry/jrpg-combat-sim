@@ -1,0 +1,8 @@
+{
+  "name": "Quick Thrust",
+  "type": "physical",
+  "target": "single_enemy",
+  "multiplier": 0.8,
+  "delay": 20,
+  "description": "Fast spear jab. Low damage, low delay."
+}

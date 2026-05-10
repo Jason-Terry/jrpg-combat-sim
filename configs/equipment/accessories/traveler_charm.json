@@ -1,0 +1,7 @@
+{
+  "name": "Traveler's Charm",
+  "slot": "accessory",
+  "type": "accessory",
+  "stat_bonuses": {"grace": 2, "fortune": 2},
+  "element": "none"
+}

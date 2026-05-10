@@ -1,0 +1,28 @@
+{
+  "memoriam": {
+    "max": 10,
+    "gain_per_action": 1,
+    "gain_per_hit_taken": 1,
+    "communion_cost": 5
+  },
+  "brace": {
+    "damage_multiplier": 0.25,
+    "delay": 50
+  },
+  "delay": {
+    "base_constant": 70,
+    "grace_factor": 0.012,
+    "delay_floor": 10,
+    "variance": 5
+  },
+  "damage": {
+    "def_divisor": 2,
+    "min_damage": 1
+  },
+  "communion": {
+    "duration_turns": 4
+  },
+  "resonance": {
+    "max_percent": 100.0
+  }
+}

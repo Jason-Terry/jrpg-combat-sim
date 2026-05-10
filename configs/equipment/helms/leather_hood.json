@@ -1,0 +1,7 @@
+{
+  "name": "Leather Hood",
+  "slot": "helm",
+  "type": "light_helm",
+  "stat_bonuses": {"mind": 1, "ward": 2, "grace": 1},
+  "element": "none"
+}

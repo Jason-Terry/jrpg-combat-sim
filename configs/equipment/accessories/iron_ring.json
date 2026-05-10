@@ -1,0 +1,7 @@
+{
+  "name": "Iron Ring",
+  "slot": "accessory",
+  "type": "accessory",
+  "stat_bonuses": {"vigor": 2, "might": 1},
+  "element": "none"
+}
